@@ -12,7 +12,7 @@ Interactive periodic table of 100 core AUGMANITAI terms for human-AI interaction
 - Hover tooltip with quick definition
 - Modal detail view with share intents (X/LinkedIn/Email)
 - Welcome overlay (one-time)
-- §1–§27 inline DE+EN disclaimer
+- §1–§29 inline DE+EN disclaimer
 
 ## Canonical identifiers
 
@@ -30,7 +30,7 @@ Interactive periodic table of 100 core AUGMANITAI terms for human-AI interaction
 ## Scope
 
 This repository contains a **curated public excerpt** from the 1000-term
-AUGMANITAI compendium. The full corpus is not hosted here. The §1–§27 bilingual
+AUGMANITAI compendium. The full corpus is not hosted here. The §1–§29 bilingual
 disclaimer inline in `index.html` provides full legal terms, including the §27
 AI-Training clause.
 
