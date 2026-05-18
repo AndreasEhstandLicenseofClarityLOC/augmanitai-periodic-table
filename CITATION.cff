@@ -1,24 +1,34 @@
+# --- FOR augmanitai-periodic-table ---
+# Decision combination: D2=A (placeholder filled with GitHub org)  D3=A (artefact DOI primary, Denkraum DOI as reference)
+# Place as CITATION.cff.NEW_DENKRAUM_2026-05-18 next to the existing file (do NOT overwrite — prior-art hash).
 cff-version: 1.2.0
-title: "AUGMANITAI Periodic Table"
 message: "If you use this work, please cite it as below."
+title: "Periodic Table of Human-AI Interaction"
 type: dataset
 authors:
   - family-names: Ehstand
     given-names: Andreas
     orcid: "https://orcid.org/0009-0006-3773-7796"
+license: CC-BY-NC-ND-4.0
+date-released: "2026-05-18"
+repository-code: "https://github.com/AndreasEhstandLicenseofClarityLOC/augmanitai-periodic-table"
+abstract: "A periodic-table-style visual organisation of defined elements of human-AI interaction. Part of the Denkraum of Bidirectional Entity-Spanning Semantic Emergence."
 identifiers:
   - type: doi
     value: "10.5281/zenodo.19317936"
-    description: "Canonical AUGMANITAI DOI"
-repository-code: "https://github.com/AndreasEhstandLicenseofClarityLOC/augmanitai-periodic-table"
-url: "https://periodic.augmanitai.com/"
-abstract: "Interactive periodic table of 100 core AUGMANITAI terms for human-AI interaction. Excerpt from the 1000-term compendium. CC BY-NC-ND 4.0."
+    description: "Artefact DOI for this repository"
 keywords:
   - human-AI interaction
-  - terminology
-  - AUGMANITAI
-  - knowledge graph
-  - performance science
-license: CC-BY-NC-ND-4.0
-date-released: 2026-04-21
-version: "1.0-v2"
+  - phenomenology
+  - periodic table
+notes: "Trademark: License of Clarity, EUIPO 019206780."
+references:
+  - type: generic
+    title: "Founding Document — Denkraum of Bidirectional Entity-Spanning Semantic Emergence"
+    authors:
+      - family-names: Ehstand
+        given-names: Andreas
+        orcid: "https://orcid.org/0009-0006-3773-7796"
+    doi: "10.5281/zenodo.20262544"
+    year: 2026
+    notes: "Concept DOI of the founding act this work is part of; resolves to latest version."
