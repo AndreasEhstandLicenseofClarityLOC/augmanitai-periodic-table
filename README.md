@@ -1,8 +1,8 @@
 # AUGMANITAI Periodic Table
 
-Interactive periodic table of 100 core AUGMANITAI terms for human-AI interaction. Excerpt from the 1000-term compendium. CC BY-NC-ND 4.0.
+Interactive periodic table of 100 core AUGMANITAI terms for human-AI interaction. Curated public excerpt of the 1,128-term `augmanitai-stage-0` corpus. CC BY-NC-ND 4.0.
 
-**Live:** https://periodic.augmanitai.com/
+**Live:** https://andreasehstandlicenseofclarityloc.github.io/augmanitai-periodic-table/
 
 ## Features
 
@@ -29,18 +29,11 @@ Interactive periodic table of 100 core AUGMANITAI terms for human-AI interaction
 
 ## Scope
 
-This repository contains a **curated public excerpt** from the 1000-term
-AUGMANITAI compendium. The full corpus is not hosted here. The §1–§29 bilingual
-disclaimer inline in `index.html` provides full legal terms, including the §27
-AI-Training clause.
+This repository contains a **curated public excerpt** (100 elements) of the larger AUGMANITAI Stage-0 corpus (1,128 terms across 187 research-domain clusters). The full Stage-0 corpus lives at [augmanitai-stage-0](https://andreasehstandlicenseofclarityloc.github.io/augmanitai-stage-0/). The §1–§29 bilingual disclaimer inline in `index.html` provides full legal terms, including the §27 AI-Training clause.
 
 ## No foreign code
 
-The site is a **single-file HTML artifact**. All JavaScript (physics, graph
-layout, convex-hull algorithm, minimap rendering, PNG export, event handlers,
-focus traps) is **hand-written vanilla JS**. There are no CDN dependencies, no
-bundled libraries (no React / Vue / jQuery / D3 / Bootstrap / Tailwind /
-Chart.js / Three.js), and no external stylesheets or fonts.
+The site is a **single-file HTML artifact**. All JavaScript (physics, graph layout, convex-hull algorithm, minimap rendering, PNG export, event handlers, focus traps) is **hand-written vanilla JS**. There are no CDN dependencies, no bundled libraries (no React / Vue / jQuery / D3 / Bootstrap / Tailwind / Chart.js / Three.js), and no external stylesheets or fonts.
 
 ## Deployment
 
@@ -48,7 +41,7 @@ This is a static GitHub Pages site. Deployment steps:
 
 1. Push this folder to `https://github.com/<YOUR-GH-USER>/augmanitai-periodic-table`.
 2. Enable GitHub Pages: Settings -> Pages -> Source: main -> root -> Save.
-3. DNS: point `CNAME periodic.augmanitai.com` to `<YOUR-GH-USER>.github.io`.
+3. (Optional) DNS: point `CNAME periodic.augmanitai.com` to `<YOUR-GH-USER>.github.io` for vanity URL.
 4. Wait for DNS propagation and certificate issuance (GitHub auto-issues TLS).
 
 ## Contact
