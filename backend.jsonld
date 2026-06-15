@@ -1,0 +1,39 @@
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "The Periodic Table of Human-AI Interaction",
+  "alternateName": "AUGMANITAI Periodic Table",
+  "description": "Interactive taxonomic visualization of 100 observable phenomena in human-AI interaction across functional domains and developmental phases. A curated public excerpt of the AUGMANITAI Compendium. Descriptive research framework.",
+  "url": "https://periodic.augmanitai.com/",
+  "applicationCategory": "EducationalApplication",
+  "applicationSubCategory": "Interactive Terminology Visualization",
+  "operatingSystem": "Any (web browser)",
+  "isAccessibleForFree": true,
+  "inLanguage": ["en", "de"],
+  "author": {
+    "@type": "Person",
+    "name": "Andreas Ehstand",
+    "@id": "https://orcid.org/0009-0006-3773-7796",
+    "jobTitle": "Independent Researcher",
+    "affiliation": {
+      "@type": "ResearchProject",
+      "name": "AUGMANITAI Research Programme",
+      "@id": "https://www.wikidata.org/wiki/Q138522830"
+    },
+    "sameAs": [
+      "https://orcid.org/0009-0006-3773-7796",
+      "https://www.wikidata.org/wiki/Q138634675"
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "AUGMANITAI Compendium",
+    "description": "Descriptive terminological framework for observed phenomena in human-AI interaction.",
+    "identifier": "https://doi.org/10.5281/zenodo.20161494",
+    "sameAs": "https://www.wikidata.org/wiki/Q138522830"
+  },
+  "citation": "https://doi.org/10.5281/zenodo.20161494",
+  "keywords": "Human-AI Interaction, AI Literacy, Periodic Table, Taxonomy, HCI, Phenomenology, AUGMANITAI",
+  "disambiguatingDescription": "AI-assisted research content, reviewed and approved by the human author. EU AI Act Article 50 transparency: synthetic/AI-assisted origin is disclosed."
+}
