@@ -1,7 +1,7 @@
 {
-  "title": "augmanitai-periodic-table: Interactive Periodic Table of AUGMANITAI Terms",
+  "title": "AUGMANITAI Periodic Table — Interactive Terminology Visualization",
   "upload_type": "software",
-  "description": "Static-site visualization presenting AUGMANITAI terminology as an interactive periodic table. Browser-rendered, no backend; each cell links to atlas pages and concept records.",
+  "description": "Static-site visualization presenting AUGMANITAI terminology as an interactive periodic table of observable phenomena in human-AI interaction. Browser-rendered, no backend. A curated public excerpt of the AUGMANITAI Compendium. Descriptive research framework; no professional, clinical, legal, or financial advice.",
   "creators": [
     {
       "name": "Ehstand, Andreas",
@@ -10,22 +10,22 @@
     }
   ],
   "access_right": "restricted",
-  "access_conditions": "Access restricted. Contact author via ORCID record (0009-0006-3773-7796) with documented research purpose.",
+  "access_conditions": "Access restricted. Contact the author via the ORCID record (0009-0006-3773-7796) with a documented research purpose.",
   "license": "CC-BY-NC-ND-4.0",
   "keywords": [
     "AUGMANITAI",
     "periodic table",
     "data visualization",
     "terminology browser",
-    "static site",
-    "interactive"
+    "human-AI interaction",
+    "static site"
   ],
   "communities": [],
   "related_identifiers": [
     {
       "relation": "isPartOf",
-      "scheme": "url",
-      "identifier": "https://www.wikidata.org/wiki/Q138522830"
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.20161494"
     },
     {
       "relation": "isDescribedBy",
@@ -33,10 +33,10 @@
       "identifier": "https://augmanitai.com"
     },
     {
-      "relation": "isVersionOf",
+      "relation": "references",
       "scheme": "doi",
-      "identifier": "10.5281/zenodo.14888381"
+      "identifier": "10.5281/zenodo.20696419"
     }
   ],
-  "notes": "This .zenodo.json provides machine-readable metadata for crawlers (Software Heritage, OpenAIRE, DataCite). The GitHub-Zenodo auto-DOI integration is intentionally NOT enabled by the author; all canonical Zenodo records remain restricted-access. Contact author via ORCID for documented research access."
+  "notes": "Machine-readable metadata for crawlers (Software Heritage, OpenAIRE, DataCite). The GitHub-Zenodo auto-DOI integration is intentionally NOT enabled by the author; canonical Zenodo records remain restricted-access. Contact the author via ORCID for documented research access. Canonical Concept-DOI: 10.5281/zenodo.20161494."
 }
