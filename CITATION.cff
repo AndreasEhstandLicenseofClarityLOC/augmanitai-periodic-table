@@ -1,6 +1,3 @@
-# --- FOR augmanitai-periodic-table ---
-# Decision combination: D2=A (placeholder filled with GitHub org)  D3=A (artefact DOI primary, Denkraum DOI as reference)
-# Place as CITATION.cff.NEW_DENKRAUM_2026-05-18 next to the existing file (do NOT overwrite — prior-art hash).
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 title: "Periodic Table of Human-AI Interaction"
@@ -9,25 +6,28 @@ authors:
   - family-names: Ehstand
     given-names: Andreas
     orcid: "https://orcid.org/0009-0006-3773-7796"
+    affiliation: "AUGMANITAI Research Programme"
 license: CC-BY-NC-ND-4.0
-date-released: "2026-05-18"
+date-released: "2026-06-15"
 repository-code: "https://github.com/AndreasEhstandLicenseofClarityLOC/augmanitai-periodic-table"
-abstract: "A periodic-table-style visual organisation of defined elements of human-AI interaction. Part of the Denkraum of Bidirectional Entity-Spanning Semantic Emergence."
+url: "https://periodic.augmanitai.com/"
+abstract: "A periodic-table-style visual organisation of 100 observable phenomena of human-AI interaction. A curated public excerpt of the AUGMANITAI Compendium. Descriptive research framework; no professional, clinical, legal, or financial advice."
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.19317936"
-    description: "Artefact DOI for this repository"
+    value: "10.5281/zenodo.20161494"
+    description: "Canonical Concept-DOI (evergreen) of the AUGMANITAI Research Programme this work is part of."
 keywords:
   - human-AI interaction
   - phenomenology
   - periodic table
+  - terminology
+  - AUGMANITAI
 references:
-  - type: generic
-    title: "Founding Document — Denkraum of Bidirectional Entity-Spanning Semantic Emergence"
+  - type: data
+    title: "AUGMANITAI Prior-Art Working Notes — Collection 1/5"
     authors:
       - family-names: Ehstand
         given-names: Andreas
         orcid: "https://orcid.org/0009-0006-3773-7796"
-    doi: "10.5281/zenodo.20262544"
+    doi: "10.5281/zenodo.20696419"
     year: 2026
-    notes: "Concept DOI of the founding act this work is part of; resolves to latest version. Trademark: License of Clarity, EUIPO 019206780."
