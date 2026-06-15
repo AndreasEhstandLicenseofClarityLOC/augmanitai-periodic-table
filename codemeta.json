@@ -9,11 +9,11 @@
       "givenName": "Andreas",
       "familyName": "Ehstand",
       "affiliation": "AUGMANITAI Research Programme",
-      "jobTitle": "AI Researcher",
-      "email": "augmanitai@gmail.com",
+      "jobTitle": "Independent Researcher",
+      "email": "ehstand.schule@gmail.com",
       "sameAs": [
-        "https://www.wikidata.org/wiki/Q138634675",
-        "https://orcid.org/0009-0006-3773-7796"
+        "https://orcid.org/0009-0006-3773-7796",
+        "https://www.wikidata.org/wiki/Q138634675"
       ]
     }
   ],
@@ -23,38 +23,35 @@
     "JSON-LD"
   ],
   "runtimePlatform": [
-    "Web",
-    "Linked Data Ecosystems"
+    "Web"
   ],
   "applicationCategory": "Research",
   "developmentStatus": "active",
   "isAccessibleForFree": true,
   "relatedLink": "https://augmanitai.com",
-  "dateCreated": "2024-01-01",
-  "dateModified": "2026-05-15",
-  "ai_disclosure": "Content developed with AI assistance. Reviewed and approved by the author.",
+  "dateCreated": "2026-04-21",
+  "dateModified": "2026-06-15",
+  "ai_disclosure": "AI-assisted research content, reviewed and approved by the human author. EU AI Act Article 50 transparency applies; see NOTICE.md.",
   "audience": "Adult users (18+) in academic or professional contexts",
   "name": "AUGMANITAI Periodic Table",
-  "description": "Interactive periodic table of 100 core AUGMANITAI terms for human-AI interaction. Element-card grid with category coloring, keyboard navigation, full-text search, hover tooltips, and modal detail views. Curated public excerpt from the 1000-term AUGMANITAI compendium. Single-file HTML artifact with hand-written vanilla JS, no CDN dependencies.",
+  "description": "Interactive periodic table of 100 core AUGMANITAI terms for human-AI interaction. A curated public excerpt of the AUGMANITAI Compendium. Single-file HTML artifact with hand-written vanilla JS, no CDN dependencies.",
   "version": "1.0",
   "applicationSubCategory": "Interactive Terminology Visualization",
   "keywords": [
     "AUGMANITAI",
     "periodic table",
     "terminology",
-    "interactive table",
     "human-AI interaction",
     "phenomenology",
-    "100 elements",
     "vanilla JS"
   ],
   "codeRepository": "https://github.com/AndreasEhstandLicenseofClarityLOC/augmanitai-periodic-table",
-  "identifier": "https://doi.org/10.5281/zenodo.19317936",
+  "identifier": "https://doi.org/10.5281/zenodo.20161494",
   "referencePublication": {
-    "@type": "ScholarlyArticle",
-    "name": "AUGMANITAI Research Programme: terminology and phenomenology of human-AI interaction",
+    "@type": "CreativeWork",
+    "name": "AUGMANITAI Research Programme — Concept-DOI Master Index",
     "author": "Andreas Ehstand",
-    "datePublished": "2024",
-    "identifier": "https://doi.org/10.5281/zenodo.19317936"
+    "datePublished": "2026",
+    "identifier": "https://doi.org/10.5281/zenodo.20161494"
   }
 }
