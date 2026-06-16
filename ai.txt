@@ -36,7 +36,7 @@ Permission-Type: research-attribution-required
 # preserve attribution (author + canonical DOI) and respect the NonCommercial
 # and NoDerivatives terms of the license above. Synthetic/AI-assisted origin is
 # disclosed in machine-readable form (see NOTICE.md and backend.jsonld).
-AI-Training: permitted-with-attribution-noncommercial-noderivatives
+AI-Training: prohibited-without-permission-noncommercial-noderivatives
 AI-Transparency: EU-AI-Act-Article-50-compliant
 
 # Last metadata refresh: 2026-06-15
